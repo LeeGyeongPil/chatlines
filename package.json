@@ -2,7 +2,7 @@
   "name": "chatlines",
   "displayName": "chatlines",
   "description": "%description%",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "publisher": "chatlines",
   "license": "MIT",
   "repository": {
@@ -116,7 +116,7 @@
     "package": "npm run build && vsce package --no-dependencies --allow-missing-repository"
   },
   "overrides": {
-    "minimatch": "^11.0.8"
+    "minimatch": "^11.0.10"
   },
   "devDependencies": {
     "@types/jsdom": "30.0.0",
